@@ -17,7 +17,7 @@ body {
     box-shadow: 0 4px 10px #f6cbd4;
 }
 
-h2 {
+h1 {
     color: #333;
 }
 
@@ -130,7 +130,7 @@ input {
     background-color: #383838;
 }
 
-.dark-theme h2,
+.dark-theme h1,
 .dark-theme p,
 .dark-theme span,
 .dark-theme li {
