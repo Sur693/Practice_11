@@ -1,0 +1,164 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f2f5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.profile-card {
+    background-color: #FCE8EC;
+    width: 300px;
+    padding: 25px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 4px 10px #f6cbd4;
+}
+
+h2 {
+    color: #333;
+}
+
+p {
+    color: #555;
+}
+
+#flowers {
+    background-color: #FFF8F5;
+    border-radius: 12px;
+    padding: 10px;
+    margin: 15px 0;
+}
+
+#flowers p {
+    font-size: 16px;
+}
+
+#flowers ul {
+    list-style: none;
+    padding: 0;
+    margin: 4px 0;
+}
+
+#flowers li {
+    background-color: #FCE8EC;
+    padding: 8px;
+    margin: 5px 0;
+    border-radius: 6px;
+    color: #555;
+}
+
+.profile-card img {
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+button {
+    background-color: #FFF8F5;
+    color: #555;
+    border: none;
+    padding: 10px 16px;
+    border-radius: 8px;
+    cursor: pointer;
+    margin: 5px;
+}
+
+button:hover {
+    background-color: #f9e4db;
+}
+
+.likes-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+}
+
+#likes {
+    font-size: 18px;
+    color: #555;
+}
+
+#likeBtn {
+  background: none;
+  border: none;
+  font-size: 36px;
+  color: #e63946;
+  cursor: pointer;
+  padding: 5px;
+  transition: transform 0.2s ease, color 0.2s ease;
+}
+
+#likeBtn:hover {
+  transform: scale(1.2);
+  color: #d62828;
+}
+
+#likeBtn:active {
+  transform: scale(0.9);
+}
+
+.hidden {
+    display: none;
+}
+
+input {
+    padding: 8px;
+    margin: 10px;
+    border: 1px #ccc;
+    border-radius: 5px;
+}
+
+.theme-container {
+    display: flex;
+    justify-content: flex-end;
+}
+
+
+
+
+
+.dark-theme {
+    background-color: #222;
+}
+
+.dark-theme .profile-card {
+    background-color: #383838;
+}
+
+.dark-theme h2,
+.dark-theme p,
+.dark-theme span,
+.dark-theme li {
+    color: white;
+}
+
+.dark-theme #flowers {
+    background-color: #494949;
+    color: white;
+}
+
+.dark-theme #flowers li {
+    background-color: #555;
+    color: white;
+    
+}
+
+.dark-theme input {
+    background-color: #444;
+    color: white;
+    border: 1px solid #777;
+}
+
+.dark-theme button:not(#likeBtn) {
+    background-color: #52745F;
+    color: white;
+}
+
+.dark-theme #likes {
+    color: white;
+}

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Карточка профиля</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <div class="profile-card">
+        <div class="theme-container">
+            <button id="themeBtn">☀️</button>
+        </div>
+        <div>
+                <img src="images/flower1.jpg" alt="Цветочный магазин" id="profileImage">
+        </div>
+        <button id="changePhotoBtn">Изменить фото</button>
+
+        <h2 id="username">Екатерина</h2>
+        <button id="changeNameBtn">Изменить имя</button>
+        <div id="nameNew" class="hidden">
+            <input type="text" id="nameInput" placeholder="Введите имя">
+        </div>
+
+        <p id="bio">Я учусь на 3 курсе по направлнию "Прикладная Информатика"</p>
+
+        <button id="bioBtn">Скрыть биографию</button>
+        <button id="dopBtn">Дополнительно</button>
+
+        <div id="flowers" class="hidden">
+            <p>Мои любимые цветы:</p>
+            <ul>
+                <li>Пионы</li>
+                <li>Гортензия</li>
+                <li>Лиллии</li>
+            </ul>
+        </div>
+
+        <div class="likes-container">
+            <span id="likes">0</span>
+            <button id="likeBtn">&#10084;</button>
+        </div>
+
+        <button id="resetBtn">Сбросить</button>
+    </div>
+
+</body>
+
+</html>
